@@ -1,0 +1,9 @@
+CARA MENGGANTI ISI WEBSITE (semua pengaturan ada di bagian atas script.js)
+
+FOTO   : taruh foto di folder photos/. Ganti nama file & caption di daftar PHOTOS (script.js). Boleh tambah/kurangi baris.
+VIDEO KENANGAN : taruh di folder videos/ (format .mp4 H.264 agar jalan di iPhone & Android). Edit daftar MEMORY_VIDEOS.
+
+  Video iPhone (.MOV) bisa dikonversi: ffmpeg -i video.MOV -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart ucapan-acop.mp4
+MUSIK  : musik instrumental music-box orisinal sudah ada di music/lagu.mp3. Mau ganti? Timpa dengan file mp3 milik sendiri bernama sama.
+TEKS   : ucapan, surat, dan doa ada di index.html.
+MEMBUKA: buka index.html di browser. Agar bisa dibagikan ke Ica, upload seluruh folder ke Netlify Drop / GitHub Pages / Vercel.

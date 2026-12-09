@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 20th Birthday, Manis ♡</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Dancing+Script:wght@600&family=Quicksand:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<button id="musicBtn" aria-label="Musik">🎶 Musik: OFF</button>
+<audio id="bgm" loop preload="none"></audio>
+
+<main id="app">
+
+<!-- 1. LANDING -->
+<section class="page active" id="p0">
+ <div class="center">
+  <p class="script">A Little Surprise for Someone Special ♡</p>
+  <h1>Happy 20th Birthday, Manis!</h1>
+  <p class="soft">Barakallah fii umrik, Ica sayang.</p>
+  <h2 class="name">Syariah’ Dinila Siregar</h2>
+  <p class="soft">Untuk perempuan kecil yang selalu punya tempat istimewa di hati Acop.</p>
+  <div class="envelope" id="env"><div class="flap"></div><div class="paper">♡</div><div class="body"></div></div>
+  <button class="btn" id="openBtn">Buka Hadiah Kecil dari Acop 💌</button>
+ </div>
+</section>
+
+<!-- 2. UCAPAN -->
+<section class="page" id="p1">
+ <div class="card reveal-text">
+  <h2>Happy 20th Birthday, Manis! ♡</h2>
+  <p>Barakallah fii umrik, Ica sayanggg! 🥹💗</p>
+  <p>Akhirnya perempuan kecil yang biasa Acop panggil Manis ini sekarang sudah genap 20 tahun. Hehehe, makin dewasa yaa Syasya.</p>
+  <p>Di hari spesial Syasya ini, Acop cuma mau bilang kalau Acop bersyukur banget bisa kenal Syasya dan punya kesempatan untuk menjadi bagian dari cerita hidup Syasya.</p>
+  <p>Semoga di umur yang baru ini, Syasya selalu diberikan kesehatan, panjang umur yang berkah, hati yang tenang, rezeki yang lancar, dan kebahagiaan yang nggak ada habisnya. Semoga apa pun yang sedang Syasya usahakan, satu per satu bisa Allah mudahkan.</p>
+  <p>Ica, kalau nanti ada hari-hari yang terasa berat, jangan terlalu keras sama diri sendiri yaa. Syasya nggak harus selalu kuat, nggak harus selalu terlihat baik-baik saja. Tetap jadi Ica yang Acop kenal, dengan segala lucu, manja, cerewet, dan tingkah random Ica itu. Hehehe.</p>
+  <p>Acop nggak bisa janji kalau setiap hari akan selalu sempurna, tapi Acop berharap kita bisa terus belajar, saling memahami, dan saling menguatkan.</p>
+  <p>Terima kasih sudah hadir di hidup Acop, Manis. Terima kasih untuk setiap senyum, cerita, tawa, dan hal-hal kecil yang mungkin sederhana, tapi selalu punya arti buat Acop.</p>
+  <p>Selamat bertambah usia, Ica kecilnya Acop.</p>
+  <p>Semoga Allah selalu menjaga Syasya, di mana pun Syasya berada. Semoga langkah Syasya selalu menuju hal-hal baik, dan semoga banyak alasan untuk tersenyum datang menghampiri Syasya.</p>
+  <p>Once again, happy birthday, my Manis. Acop loves you! ❤️</p>
+  <p class="sign">With love, Acop — seseorang yang selalu ingin melihat Syasya bahagia.</p>
+ </div>
+</section>
+
+<!-- 3. SURAT -->
+<section class="page" id="p2">
+ <div class="center">
+  <h2>A Little Letter for My Favorite Person</h2>
+  <div class="env2" id="env2"><span>💌</span><small>Ketuk untuk membuka surat</small></div>
+  <div class="letter" id="letter" hidden>
+   <p class="script">Untuk Ica, Manisnya Acop 🌸</p>
+   <p id="typed" data-text="Hai, Manis. Surat kecil ini Acop tulis pelan-pelan, supaya Syasya tahu kalau di balik semua tingkah random dan cerewetnya Syasya, ada seseorang yang diam-diam selalu bersyukur kenal Syasya. Di umur yang ke-20 ini, Acop cuma berharap Syasya bahagia, sehat, dan selalu merasa dicintai. Kalau lagi capek, ingat ya: Syasya nggak sendirian. Ada Acop yang selalu berdoa buat Syasya. 🤍"></p>
+   <p class="sign" id="closing" style="opacity:0">Terima kasih sudah menjadi bagian indah dalam cerita Acop. Jangan lupa bahagia terus ya, Manis.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 4. FOTO -->
+<section class="page" id="p3">
+ <h2 class="title">Our Little Memories 📸</h2>
+ <p class="hint">Ketuk foto untuk memperbesar</p>
+ <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- 5. VIDEO KENANGAN -->
+<section class="page" id="p4">
+ <h2 class="title">Every Little Moment with You 🎥</h2>
+ <div class="videos" id="videos"></div>
+</section>
+
+<!-- 6. VOUCHER -->
+<section class="page" id="p5">
+ <h2 class="title">Voucher Cinta dari Acop 🎟️</h2>
+ <p class="hint">Ketuk voucher untuk mengklaimnya, Syasya!</p>
+ <div class="vouchers" id="vouchers"></div>
+</section>
+
+<!-- 7. KUE -->
+<section class="page" id="p6">
+ <div class="center">
+  <h2>Make a Wish, Manis!</h2>
+  <div class="cake" id="cake"><div class="candles" id="candles"></div><div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div></div>
+  <button class="btn" id="blowBtn">Tiup Lilinnya, Manis! 🎂</button>
+  <p class="wish" id="wish"></p>
+ </div>
+</section>
+
+<!-- 8. DOA -->
+<section class="page" id="p7">
+ <div class="card calm">
+  <h2>Barakallah fii umrik, Syasya.</h2>
+  <p>Semoga Allah selalu memberikan kesehatan, umur yang berkah, hati yang tenang, langkah yang dimudahkan, rezeki yang baik, dan kebahagiaan di setiap perjalanan hidup Syasya.</p>
+  <p>Semoga Syasya selalu berada dalam lindungan-Nya, dikelilingi orang-orang baik, dan diberikan kekuatan untuk melewati setiap proses kehidupan.</p>
+  <p>Aamiin ya Rabbal ’alamin. 🤍</p>
+ </div>
+</section>
+
+<!-- 9. KEJUTAN -->
+<section class="page" id="p8">
+ <div class="center">
+  <h2>Kejutan Kecil dari Acop 🎁</h2>
+  <div class="btns" id="surprises"></div>
+  <p class="msg" id="msg">Pilih salah satu tombol di atas, Manis 💗</p>
+ </div>
+</section>
+
+<!-- 10. PENUTUP -->
+<section class="page" id="p9">
+ <div class="center">
+  <h1>Once Again, Happy 20th Birthday, My Manis! ❤️</h1>
+  <p class="soft">Terus tumbuh menjadi perempuan hebat, Ica. Jangan pernah lupa kalau Syasya berharga dan pantas mendapatkan banyak hal baik.</p>
+  <p class="soft">Terima kasih sudah hadir dalam cerita Acop.</p>
+  <p class="script big">With Love, Acop ♡</p>
+  <button class="btn ghost" id="restart">↺ Kembali ke awal</button>
+ </div>
+</section>
+</main>
+
+<nav id="nav" hidden>
+ <button id="prev" aria-label="Sebelumnya">‹</button>
+ <div id="dots"></div>
+ <button id="next" aria-label="Berikutnya">›</button>
+</nav>
+<div id="lightbox" hidden><img alt=""><p></p></div>
+<script src="script.js"></script>
+</body>
+</html>
